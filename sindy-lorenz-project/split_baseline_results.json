@@ -1,0 +1,38 @@
+[
+ {
+  "noise": 0.0,
+  "model": "SINDy (STLSQ)",
+  "terms": 7,
+  "E_percent": 1.244411718201,
+  "FP": 0,
+  "FN": 0,
+  "test_derivative_error": 0.006139754950785908
+ },
+ {
+  "noise": 0.0,
+  "model": "baseline: plain least squares",
+  "terms": 30,
+  "E_percent": 12.288621665846101,
+  "FP": 23,
+  "FN": 0,
+  "test_derivative_error": 0.007501591102016755
+ },
+ {
+  "noise": 0.1,
+  "model": "SINDy (STLSQ)",
+  "terms": 9,
+  "E_percent": 8.006665826819486,
+  "FP": 3,
+  "FN": 1,
+  "test_derivative_error": 0.07813501324385956
+ },
+ {
+  "noise": 0.1,
+  "model": "baseline: plain least squares",
+  "terms": 30,
+  "E_percent": 29.992709471280747,
+  "FP": 23,
+  "FN": 0,
+  "test_derivative_error": 0.07699312862670019
+ }
+]

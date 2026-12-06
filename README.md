@@ -3,4 +3,4 @@
 Ahmad Shah — Scientific Machine Learning and Reinforcement Learning, 2026–2027
 
 ## Contents
-- [`burgers-neural-operator-project/`](burgers-neural-operator-project) — course project (IWMS 2): learning the solution operator of the viscous Burgers equation with FNO and DeepONet, compared with a linear model and an MLP. The notebook runs from data generation to every result.
+- [`sindy-lorenz-project/`](sindy-lorenz-project) — course project (IWMS): discovering the Lorenz equations from noisy data with SINDy, a bootstrap ensemble for uncertainty, and a comparison with a plain least-squares baseline. The notebooks run from data generation to every result.
